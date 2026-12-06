@@ -6,7 +6,6 @@
 <a href="https://github.com/Axelix09"><img src="https://img.shields.io/badge/CR%C3%89DITOS%20AXELIX09-D90429?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=3d0c11" alt="CR%C3%89DITOS AXELIX09"></a>
 <a href="https://luxinfinity.vercel.app/dashboard"><img src="https://img.shields.io/badge/API%20LUXINFINITY-FF4D5E?style=for-the-badge&logo=vercel&logoColor=FFFFFF&labelColor=3d0c11" alt="API LUXINFINITY"></a>
 
-<sub>💜 Gracias a <a href="https://github.com/Axelix09"><b>Axelix09</b></a> por <a href="https://luxinfinity.vercel.app/dashboard"><b>LuxInfinity</b></a>, la API que usa este bot</sub>
 
 <a href="#-qué-trae"><img src="https://img.shields.io/badge/COMANDOS-5C0A14?style=for-the-badge&logo=gnubash&logoColor=FFFFFF&labelColor=3d0c11" alt="COMANDOS"></a>
 <a href="#-requisitos"><img src="https://img.shields.io/badge/REQUISITOS-7A0C1B?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF&labelColor=3d0c11" alt="REQUISITOS"></a>
