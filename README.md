@@ -2,35 +2,44 @@
 
 <img src="assets/readme/banner.jpg" width="100%" alt="NyxBot">
 
-<a href="https://wa.me/573142351317?text=Hola%2C%20tengo%20un%20problema%20con%20NyxBot"><img src="https://img.shields.io/badge/CONTACTO%20WHATSAPP-9B111E?style=for-the-badge&logo=whatsapp&logoColor=FFFFFF&labelColor=3d0c11" alt="CONTACTO WHATSAPP"></a>
-<a href="https://github.com/Axelix09"><img src="https://img.shields.io/badge/CR%C3%89DITOS%20AXELIX09-D90429?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=3d0c11" alt="CR%C3%89DITOS AXELIX09"></a>
-<a href="https://luxinfinity.vercel.app/dashboard"><img src="https://img.shields.io/badge/API%20LUXINFINITY-FF4D5E?style=for-the-badge&logo=vercel&logoColor=FFFFFF&labelColor=3d0c11" alt="API LUXINFINITY"></a>
+<p align="center">
+<a href="https://wa.me/573142351317?text=Hola%2C%20tengo%20un%20problema%20con%20NyxBot"><img src="https://img.shields.io/badge/CONTACTO%20WHATSAPP-9B111E?style=for-the-badge&logo=whatsapp&logoColor=FFFFFF&labelColor=4a0e16" alt="CONTACTO WHATSAPP"></a>
+<a href="https://github.com/Axelix09"><img src="https://img.shields.io/badge/CR%C3%89DITOS%20AXELIX09-C1121F?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=4a0e16" alt="CRÉDITOS AXELIX09"></a>
+<a href="https://luxinfinity.vercel.app/dashboard"><img src="https://img.shields.io/badge/API%20LUXINFINITY-E5173F?style=for-the-badge&logo=vercel&logoColor=FFFFFF&labelColor=4a0e16" alt="API LUXINFINITY"></a>
+</p>
 
+<p align="center">
+<a href="#-qué-trae"><img src="https://img.shields.io/badge/COMANDOS-9B111E?style=for-the-badge&logo=gnubash&logoColor=FFFFFF&labelColor=4a0e16" alt="COMANDOS"></a>
+<a href="#-requisitos"><img src="https://img.shields.io/badge/REQUISITOS-B91523?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF&labelColor=4a0e16" alt="REQUISITOS"></a>
+<a href="#-instalación"><img src="https://img.shields.io/badge/INSTALACI%C3%93N-C8102E?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgM3YxMk03IDEwbDUgNSA1LTVNNCAyMGgxNiIvPjwvc3ZnPg%3D%3D&labelColor=4a0e16" alt="INSTALACIÓN"></a>
+<a href="#-configuración"><img src="https://img.shields.io/badge/CONFIGURAR-D90429?style=for-the-badge&logo=dotenv&logoColor=FFFFFF&labelColor=4a0e16" alt="CONFIGURAR"></a>
+</p>
 
-<a href="#-qué-trae"><img src="https://img.shields.io/badge/COMANDOS-5C0A14?style=for-the-badge&logo=gnubash&logoColor=FFFFFF&labelColor=3d0c11" alt="COMANDOS"></a>
-<a href="#-requisitos"><img src="https://img.shields.io/badge/REQUISITOS-7A0C1B?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF&labelColor=3d0c11" alt="REQUISITOS"></a>
-<a href="#-instalación"><img src="https://img.shields.io/badge/INSTALACI%C3%93N-9B111E?style=for-the-badge&logo=termux&logoColor=FFFFFF&labelColor=3d0c11" alt="INSTALACI%C3%93N"></a>
-<a href="#-configuración"><img src="https://img.shields.io/badge/CONFIGURAR-B91523?style=for-the-badge&logo=dotenv&logoColor=FFFFFF&labelColor=3d0c11" alt="CONFIGURAR"></a>
-<a href="#-vincular-whatsapp"><img src="https://img.shields.io/badge/VINCULAR-D90429?style=for-the-badge&logo=whatsapp&logoColor=FFFFFF&labelColor=3d0c11" alt="VINCULAR"></a>
+<p align="center">
+<a href="#-vincular-whatsapp"><img src="https://img.shields.io/badge/VINCULAR-B91523?style=for-the-badge&logo=whatsapp&logoColor=FFFFFF&labelColor=4a0e16" alt="VINCULAR"></a>
+<a href="#-si-algo-falla"><img src="https://img.shields.io/badge/PROBLEMAS-D90429?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSI4IiB5PSI4IiB3aWR0aD0iOCIgaGVpZ2h0PSIxMiIgcng9IjQiLz48cGF0aCBkPSJNMTIgOHYxMk04IDEzSDRNMTYgMTNoNE04LjUgOS41TDUgNi41TTE1LjUgOS41TDE5IDYuNU04IDE3LjVsLTMuNSAyTTE2IDE3LjVsMy41IDJNOSA2YTMgMyAwIDAxNiAwIi8%2BPC9zdmc%2B&labelColor=4a0e16" alt="PROBLEMAS"></a>
+<a href="#-antes-de-dejarlo-corriendo"><img src="https://img.shields.io/badge/SEGURIDAD-E5173F?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgM2w4IDN2NmMwIDUtMy41IDgtOCA5LTQuNS0xLTgtNC04LTlWNnoiLz48cGF0aCBkPSJNOSAxMmwyIDIgNC00Ii8%2BPC9zdmc%2B&labelColor=4a0e16" alt="SEGURIDAD"></a>
+</p>
 
-<a href="#-si-algo-falla"><img src="https://img.shields.io/badge/PROBLEMAS-EF233C?style=for-the-badge&labelColor=3d0c11" alt="PROBLEMAS"></a>
-<a href="#-antes-de-dejarlo-corriendo"><img src="https://img.shields.io/badge/SEGURIDAD-FF4D5E?style=for-the-badge&labelColor=3d0c11" alt="SEGURIDAD"></a>
-<a href="#-sub-bots"><img src="https://img.shields.io/badge/SUB%20BOTS-FF7A85?style=for-the-badge&labelColor=3d0c11" alt="SUB BOTS"></a>
-<a href="#-estructura-del-proyecto"><img src="https://img.shields.io/badge/ESTRUCTURA-FFA3AB?style=for-the-badge&labelColor=3d0c11" alt="ESTRUCTURA"></a>
-<a href="#-licencia"><img src="https://img.shields.io/badge/LICENCIA-FFC7CC?style=for-the-badge&logo=gnu&logoColor=3d0c11&labelColor=3d0c11" alt="LICENCIA"></a>
-<a href="https://github.com/Dixguitop/NyxBot/fork"><img src="https://img.shields.io/badge/FORK-FFE3E5?style=for-the-badge&logo=github&logoColor=3d0c11&labelColor=3d0c11" alt="FORK"></a>
+<p align="center">
+<a href="#-sub-bots"><img src="https://img.shields.io/badge/SUB%20BOTS-B91523?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSI0IiB5PSI4IiB3aWR0aD0iMTYiIGhlaWdodD0iMTIiIHJ4PSIzIi8%2BPHBhdGggZD0iTTEyIDR2NE05IDEzLjV2MU0xNSAxMy41djFNMiAxM3YzTTIyIDEzdjMiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjMuNSIgcj0iMSIvPjwvc3ZnPg%3D%3D&labelColor=4a0e16" alt="SUB BOTS"></a>
+<a href="#-estructura-del-proyecto"><img src="https://img.shields.io/badge/ESTRUCTURA-D90429?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMyA2YTEgMSAwIDAxMS0xaDVsMiAyaDhhMSAxIDAgMDExIDF2MTBhMSAxIDAgMDEtMSAxSDRhMSAxIDAgMDEtMS0xeiIvPjwvc3ZnPg%3D%3D&labelColor=4a0e16" alt="ESTRUCTURA"></a>
+<a href="#-licencia"><img src="https://img.shields.io/badge/LICENCIA-E5173F?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNyAzaDhsNCA0djE0SDd6Ii8%2BPHBhdGggZD0iTTE1IDN2NGg0TTEwIDEyaDZNMTAgMTZoNiIvPjwvc3ZnPg%3D%3D&labelColor=4a0e16" alt="LICENCIA"></a>
+<a href="https://github.com/Dixguitop/NyxBot/fork"><img src="https://img.shields.io/badge/FORK-F23A4F?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSI2IiBjeT0iNSIgcj0iMiIvPjxjaXJjbGUgY3g9IjE4IiBjeT0iNSIgcj0iMiIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTkiIHI9IjIiLz48cGF0aCBkPSJNNiA3djJhMyAzIDAgMDAzIDNoNmEzIDMgMCAwMDMtM1Y3TTEyIDEydjUiLz48L3N2Zz4%3D&labelColor=4a0e16" alt="FORK"></a>
+</p>
 
-<img src="assets/readme/titulo.svg" width="360" alt="NyxBot">
+<p align="center"><img src="assets/readme/titulo.svg" width="260" alt="NyxBot"></p>
 
-**Bot de WhatsApp con RPG, IA, descargas, stickers y moderación para grupos.**
-228 comandos en 12 categorías. Escribe `.menu` y míralos todos.
+<p align="center"><img src="assets/readme/descripcion.svg" width="620" alt="Bot de WhatsApp con RPG, IA, descargas, stickers y moderación para grupos. 228 comandos en 12 categorías. Escribe .menu y míralos todos."></p>
 
-<img src="assets/readme/frases.svg" width="560" alt="RPG, descargas, IA, stickers y moderación">
+<p align="center"><img src="assets/readme/frases.svg" width="340" alt="RPG, descargas, IA, stickers y moderación"></p>
 
-<img alt="Node 22 o más" src="https://img.shields.io/badge/node-%E2%89%A522-B91523?style=flat-square&logo=nodedotjs&logoColor=white&labelColor=3d0c11">
-<img alt="Termux" src="https://img.shields.io/badge/termux-compatible-D90429?style=flat-square&logo=android&logoColor=white&labelColor=3d0c11">
-<img alt="Baileys" src="https://img.shields.io/badge/baileys-7.0-EF233C?style=flat-square&labelColor=3d0c11">
-<img alt="Licencia GPL-3.0" src="https://img.shields.io/badge/licencia-GPL--3.0-FF4D5E?style=flat-square&labelColor=3d0c11">
+<p align="center">
+<img alt="Node 22 o más" src="https://img.shields.io/badge/node-%E2%89%A522-B91523?style=flat-square&logo=nodedotjs&logoColor=white&labelColor=4a0e16">
+<img alt="Termux" src="https://img.shields.io/badge/termux-compatible-D90429?style=flat-square&logo=android&logoColor=white&labelColor=4a0e16">
+<img alt="Baileys" src="https://img.shields.io/badge/baileys-7.0-E5173F?style=flat-square&labelColor=4a0e16">
+<img alt="Licencia GPL-3.0" src="https://img.shields.io/badge/licencia-GPL--3.0-F23A4F?style=flat-square&labelColor=4a0e16">
+</p>
 
 </div>
 
@@ -288,4 +297,5 @@ Hecho con 💜 por **Dixguitoop** 🌙
 <sub>₊ ˚ ⋆ ☾ ⋆ ˚ ₊</sub>
 
 </div>
+
 
