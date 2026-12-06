@@ -68,6 +68,7 @@ Ahora configura el bot (siguiente sección) y préndelo:
 
 ```bash
 bash iniciar.sh
+o npm start (funciona igual)
 ```
 
 La primera vez te pide vincular WhatsApp, mira [Vincular WhatsApp](#-vincular-whatsapp). Cuando conecte escribe `.ping` y `.menu`.
