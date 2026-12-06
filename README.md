@@ -2,40 +2,40 @@
 
 <img src="assets/readme/banner.jpg" width="100%" alt="NyxBot">
 
-<a href="https://wa.me/573142351317?text=Hola%2C%20tengo%20un%20problema%20con%20NyxBot"><img src="https://img.shields.io/badge/CONTACTO%20WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="CONTACTO WHATSAPP"></a>
-<a href="https://github.com/Axelix09"><img src="https://img.shields.io/badge/CR%C3%89DITOS%20AXELIX09-F107A3?style=for-the-badge&logo=github&logoColor=white" alt="CR%C3%89DITOS AXELIX09"></a>
-<a href="https://luxinfinity.vercel.app/dashboard"><img src="https://img.shields.io/badge/API%20LUXINFINITY-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" alt="API LUXINFINITY"></a>
+<a href="https://wa.me/573142351317?text=Hola%2C%20tengo%20un%20problema%20con%20NyxBot"><img src="https://img.shields.io/badge/CONTACTO%20WHATSAPP-9B111E?style=for-the-badge&logo=whatsapp&logoColor=FFFFFF&labelColor=3d0c11" alt="CONTACTO WHATSAPP"></a>
+<a href="https://github.com/Axelix09"><img src="https://img.shields.io/badge/CR%C3%89DITOS%20AXELIX09-D90429?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=3d0c11" alt="CR%C3%89DITOS AXELIX09"></a>
+<a href="https://luxinfinity.vercel.app/dashboard"><img src="https://img.shields.io/badge/API%20LUXINFINITY-FF4D5E?style=for-the-badge&logo=vercel&logoColor=FFFFFF&labelColor=3d0c11" alt="API LUXINFINITY"></a>
 
-<sub>💜 Gracias a <a href="https://github.com/Axelix09"><b>Axelix09</b></a> por <a href="https://luxinfinity.vercel.app/dashboard"><b>LuxInfinity</b></a>, la API que usa este bot · <a href="#-créditos">todos los créditos</a></sub>
+<sub>💜 Gracias a <a href="https://github.com/Axelix09"><b>Axelix09</b></a> por <a href="https://luxinfinity.vercel.app/dashboard"><b>LuxInfinity</b></a>, la API que usa este bot</sub>
 
-<a href="#-qué-trae"><img src="https://img.shields.io/badge/COMANDOS-2b1d4f?style=for-the-badge&logo=gnubash&logoColor=white" alt="COMANDOS"></a>
-<a href="#-requisitos"><img src="https://img.shields.io/badge/REQUISITOS-2b1d4f?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="REQUISITOS"></a>
-<a href="#-instalación"><img src="https://img.shields.io/badge/INSTALACI%C3%93N-2b1d4f?style=for-the-badge&logo=termux&logoColor=white" alt="INSTALACI%C3%93N"></a>
-<a href="#-configuración"><img src="https://img.shields.io/badge/CONFIGURAR-2b1d4f?style=for-the-badge&logo=dotenv&logoColor=white" alt="CONFIGURAR"></a>
-<a href="#-vincular-whatsapp"><img src="https://img.shields.io/badge/VINCULAR-2b1d4f?style=for-the-badge&logo=whatsapp&logoColor=white" alt="VINCULAR"></a>
+<a href="#-qué-trae"><img src="https://img.shields.io/badge/COMANDOS-5C0A14?style=for-the-badge&logo=gnubash&logoColor=FFFFFF&labelColor=3d0c11" alt="COMANDOS"></a>
+<a href="#-requisitos"><img src="https://img.shields.io/badge/REQUISITOS-7A0C1B?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF&labelColor=3d0c11" alt="REQUISITOS"></a>
+<a href="#-instalación"><img src="https://img.shields.io/badge/INSTALACI%C3%93N-9B111E?style=for-the-badge&logo=termux&logoColor=FFFFFF&labelColor=3d0c11" alt="INSTALACI%C3%93N"></a>
+<a href="#-configuración"><img src="https://img.shields.io/badge/CONFIGURAR-B91523?style=for-the-badge&logo=dotenv&logoColor=FFFFFF&labelColor=3d0c11" alt="CONFIGURAR"></a>
+<a href="#-vincular-whatsapp"><img src="https://img.shields.io/badge/VINCULAR-D90429?style=for-the-badge&logo=whatsapp&logoColor=FFFFFF&labelColor=3d0c11" alt="VINCULAR"></a>
 
-<a href="#-si-algo-falla"><img src="https://img.shields.io/badge/PROBLEMAS-2b1d4f?style=for-the-badge" alt="PROBLEMAS"></a>
-<a href="#-antes-de-dejarlo-corriendo"><img src="https://img.shields.io/badge/SEGURIDAD-2b1d4f?style=for-the-badge" alt="SEGURIDAD"></a>
-<a href="#-sub-bots"><img src="https://img.shields.io/badge/SUB%20BOTS-2b1d4f?style=for-the-badge" alt="SUB BOTS"></a>
-<a href="#-estructura-del-proyecto"><img src="https://img.shields.io/badge/ESTRUCTURA-2b1d4f?style=for-the-badge" alt="ESTRUCTURA"></a>
-<a href="#-licencia"><img src="https://img.shields.io/badge/LICENCIA-2b1d4f?style=for-the-badge&logo=gnu&logoColor=white" alt="LICENCIA"></a>
-<a href="https://github.com/Dixguitop/NyxBot/fork"><img src="https://img.shields.io/badge/FORK-181717?style=for-the-badge&logo=github&logoColor=white" alt="FORK"></a>
+<a href="#-si-algo-falla"><img src="https://img.shields.io/badge/PROBLEMAS-EF233C?style=for-the-badge&labelColor=3d0c11" alt="PROBLEMAS"></a>
+<a href="#-antes-de-dejarlo-corriendo"><img src="https://img.shields.io/badge/SEGURIDAD-FF4D5E?style=for-the-badge&labelColor=3d0c11" alt="SEGURIDAD"></a>
+<a href="#-sub-bots"><img src="https://img.shields.io/badge/SUB%20BOTS-FF7A85?style=for-the-badge&labelColor=3d0c11" alt="SUB BOTS"></a>
+<a href="#-estructura-del-proyecto"><img src="https://img.shields.io/badge/ESTRUCTURA-FFA3AB?style=for-the-badge&labelColor=3d0c11" alt="ESTRUCTURA"></a>
+<a href="#-licencia"><img src="https://img.shields.io/badge/LICENCIA-FFC7CC?style=for-the-badge&logo=gnu&logoColor=3d0c11&labelColor=3d0c11" alt="LICENCIA"></a>
+<a href="https://github.com/Dixguitop/NyxBot/fork"><img src="https://img.shields.io/badge/FORK-FFE3E5?style=for-the-badge&logo=github&logoColor=3d0c11&labelColor=3d0c11" alt="FORK"></a>
 
-# 🌙 NyxBot
+<img src="assets/readme/titulo.svg" width="360" alt="NyxBot">
 
 **Bot de WhatsApp con RPG, IA, descargas, stickers y moderación para grupos.**
 228 comandos en 12 categorías. Escribe `.menu` y míralos todos.
 
-<img src="https://readme-typing-svg.demolab.com?font=Baloo+2&weight=600&size=22&duration=2800&pause=1200&color=C77DFF&background=FFFFFF00&center=true&vCenter=true&width=640&height=52&lines=RPG%2C%20gacha%20y%20duelos;descargas%20de%20todo;IA%2C%20stickers%20y%20edici%C3%B3n;moderaci%C3%B3n%20para%20grupos" alt="Qué trae NyxBot">
+<img src="assets/readme/frases.svg" width="560" alt="RPG, descargas, IA, stickers y moderación">
 
-<img alt="Node 22 o más" src="https://img.shields.io/badge/node-%E2%89%A522-2b1d4f?style=flat-square&logo=nodedotjs&logoColor=white">
-<img alt="Termux" src="https://img.shields.io/badge/termux-compatible-2b1d4f?style=flat-square&logo=android&logoColor=white">
-<img alt="Baileys" src="https://img.shields.io/badge/baileys-7.0-2b1d4f?style=flat-square">
-<img alt="Licencia GPL-3.0" src="https://img.shields.io/badge/licencia-GPL--3.0-F107A3?style=flat-square">
+<img alt="Node 22 o más" src="https://img.shields.io/badge/node-%E2%89%A522-B91523?style=flat-square&logo=nodedotjs&logoColor=white&labelColor=3d0c11">
+<img alt="Termux" src="https://img.shields.io/badge/termux-compatible-D90429?style=flat-square&logo=android&logoColor=white&labelColor=3d0c11">
+<img alt="Baileys" src="https://img.shields.io/badge/baileys-7.0-EF233C?style=flat-square&labelColor=3d0c11">
+<img alt="Licencia GPL-3.0" src="https://img.shields.io/badge/licencia-GPL--3.0-FF4D5E?style=flat-square&labelColor=3d0c11">
 
 </div>
 
----
+<p align="center"><img src="assets/readme/divisor.svg" width="100%" alt=""></p>
 
 ## ✨ Qué trae
 
@@ -46,7 +46,7 @@
 | 🖌️ **Edición**<br>Quitar fondo, mejorar, pixelar, blur y más | 🧰 **Utilidades e IA**<br>Chat con IA, imágenes, traductor, QR, clima y más | 🛡️ **Moderación**<br>Antilink, warns, bienvenida, kick y control del grupo |
 | 👑 **Dueño**<br>Apagar comandos, ban, broadcast y sub bots | 🌐 **General**<br>Menú y ping | 🔞 **NSFW**<br>Contenido +18, se apaga con `.cmd off nsfw` |
 
----
+<p align="center"><img src="assets/readme/divisor.svg" width="100%" alt=""></p>
 
 ## 🚀 Instalación
 
@@ -68,6 +68,7 @@ Ahora configura el bot (siguiente sección) y préndelo:
 
 ```bash
 bash iniciar.sh
+o npm start (funciona igual)
 ```
 
 La primera vez te pide vincular WhatsApp, mira [Vincular WhatsApp](#-vincular-whatsapp). Cuando conecte escribe `.ping` y `.menu`.
@@ -97,7 +98,7 @@ Si no existe `~/storage`, corre antes `termux-setup-storage`. No lo ejecutes des
 
 </details>
 
----
+<p align="center"><img src="assets/readme/divisor.svg" width="100%" alt=""></p>
 
 ## 📋 Requisitos
 
@@ -116,7 +117,7 @@ Si no existe `~/storage`, corre antes `termux-setup-storage`. No lo ejecutes des
 - En celular te va bien con Android de 3 GB de RAM o más.
 - En un host necesitas Node 22, ffmpeg y yt-dlp, y que no borre `auth/`, `data/` ni `database/` al reiniciar. Muchos hosts gratis no dejan instalarlos.
 
----
+<p align="center"><img src="assets/readme/divisor.svg" width="100%" alt=""></p>
 
 ## 🔑 Configuración
 
@@ -173,7 +174,7 @@ Usa una cuenta secundaria: las cookies son tu sesión. El `.gitignore` ya lo exc
 
 </details>
 
----
+<p align="center"><img src="assets/readme/divisor.svg" width="100%" alt=""></p>
 
 ## 🔗 Vincular WhatsApp
 
@@ -199,19 +200,19 @@ La primera vez que prendes el bot te pregunta cómo conectarlo:
 - Sin consola interactiva (hosts), usa el QR automáticamente.
 - No lo tengas prendido dos veces con la misma sesión.
 
----
+<p align="center"><img src="assets/readme/divisor.svg" width="100%" alt=""></p>
 
 ## 🖼️ Menú con imágenes
 
 Pon imágenes `.jpg` en `assets/menu/`. Cada `.menu` manda una al azar. Si la carpeta está vacía, manda el menú en texto.
 
----
+<p align="center"><img src="assets/readme/divisor.svg" width="100%" alt=""></p>
 
 ## 🤖 Sub bots
 
 `.serbot` (también `.subbot` y `.jadibot`) conecta otro número como sub bot, por QR o código. Cada uno guarda su sesión en `subbots/` y gasta RAM extra: si tu celular va justo, usa pocos o ninguno.
 
----
+<p align="center"><img src="assets/readme/divisor.svg" width="100%" alt=""></p>
 
 ## 🧩 Estructura del proyecto
 
@@ -232,7 +233,7 @@ subbots/            sesiones de sub bots (se crea con .serbot)
 
 Para respaldo guarda `database/`, `data/`, `.env` y `auth/`.
 
----
+<p align="center"><img src="assets/readme/divisor.svg" width="100%" alt=""></p>
 
 ## 🔧 Si algo falla
 
@@ -247,7 +248,7 @@ Para respaldo guarda `database/`, `data/`, `.env` y `auth/`.
 - **`node` con versión vieja:** `pkg upgrade` y revisa con `node -v` (necesitas 22+).
 - **Error de límite en una descarga o búsqueda:** espera unos segundos y reintenta.
 
----
+<p align="center"><img src="assets/readme/divisor.svg" width="100%" alt=""></p>
 
 ## 🔒 Antes de dejarlo corriendo
 
@@ -256,18 +257,13 @@ Para respaldo guarda `database/`, `data/`, `.env` y `auth/`.
 - `OWNER_NUMBER` es quien controla el bot: pon solo tu número.
 - Si no quieres contenido +18: `.cmd off nsfw`.
 
----
+<p align="center"><img src="assets/readme/divisor.svg" width="100%" alt=""></p>
 
 ## 📄 Licencia
 
 NyxBot va con licencia **GPL-3.0**. Puedes usarlo, modificarlo y compartirlo, pero si publicas tu versión tiene que seguir siendo código abierto con la misma licencia y conservando los créditos. Está en [`LICENSE`](LICENSE).
 
----
-
-## 💜 Créditos
-
-- **[Axelix09](https://github.com/Axelix09):** gracias por sus APIs (LuxInfinity), usé muchas en el bot. Documentación: <https://luxinfinity.vercel.app/dashboard>
-- [Baileys](https://github.com/WhiskeySockets/Baileys), [yt-dlp](https://github.com/yt-dlp/yt-dlp) y [FFmpeg](https://ffmpeg.org/).
+<p align="center"><img src="assets/readme/divisor.svg" width="100%" alt=""></p>
 
 ## 📞 ¿Tienes algún problema?
 
@@ -279,12 +275,18 @@ Escríbeme a mi WhatsApp con lo que intentabas hacer y el error que sale en la c
 
 <br>
 
-<a href="https://github.com/Dixguitop/NyxBot/stargazers"><img src="https://img.shields.io/github/stars/Dixguitop/NyxBot?style=for-the-badge&logo=github&logoColor=white&color=8A2BE2&labelColor=2b1d4f" alt="Estrellas"></a>
-<a href="https://github.com/Dixguitop/NyxBot/forks"><img src="https://img.shields.io/github/forks/Dixguitop/NyxBot?style=for-the-badge&logo=github&logoColor=white&color=F107A3&labelColor=2b1d4f" alt="Forks"></a>
+<a href="https://github.com/Dixguitop/NyxBot/stargazers"><img src="https://img.shields.io/github/stars/Dixguitop/NyxBot?style=for-the-badge&logo=github&logoColor=white&color=D90429&labelColor=3d0c11" alt="Estrellas"></a>
+<a href="https://github.com/Dixguitop/NyxBot/forks"><img src="https://img.shields.io/github/forks/Dixguitop/NyxBot?style=for-the-badge&logo=github&logoColor=white&color=FF4D5E&labelColor=3d0c11" alt="Forks"></a>
 
 <br>
 
-Hecho por **Dixguitoop** 🌙
+<sub>✧ ･ﾟ: ⋆ ✧･ﾟ: ☾ :･ﾟ✧ ⋆ :･ﾟ✧</sub>
+
+Hecho con 💜 por **Dixguitoop** 🌙
+
+<sub>con ayuda de <a href="https://github.com/WhiskeySockets/Baileys">Baileys</a>, <a href="https://github.com/yt-dlp/yt-dlp">yt-dlp</a> y <a href="https://ffmpeg.org/">FFmpeg</a></sub>
+
+<sub>₊ ˚ ⋆ ☾ ⋆ ˚ ₊</sub>
 
 </div>
 
