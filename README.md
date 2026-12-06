@@ -9,22 +9,22 @@
 </p>
 
 <p align="center">
-<a href="#-qué-trae"><img src="https://img.shields.io/badge/COMANDOS-9B111E?style=for-the-badge&logo=gnubash&logoColor=FFFFFF&labelColor=4a0e16" alt="COMANDOS"></a>
-<a href="#-requisitos"><img src="https://img.shields.io/badge/REQUISITOS-B91523?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF&labelColor=4a0e16" alt="REQUISITOS"></a>
-<a href="#-instalación"><img src="https://img.shields.io/badge/INSTALACI%C3%93N-C8102E?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgM3YxMk03IDEwbDUgNSA1LTVNNCAyMGgxNiIvPjwvc3ZnPg%3D%3D&labelColor=4a0e16" alt="INSTALACIÓN"></a>
-<a href="#-configuración"><img src="https://img.shields.io/badge/CONFIGURAR-D90429?style=for-the-badge&logo=dotenv&logoColor=FFFFFF&labelColor=4a0e16" alt="CONFIGURAR"></a>
+<a href="#que-trae"><img src="https://img.shields.io/badge/COMANDOS-9B111E?style=for-the-badge&logo=gnubash&logoColor=FFFFFF&labelColor=4a0e16" alt="COMANDOS"></a>
+<a href="#requisitos"><img src="https://img.shields.io/badge/REQUISITOS-B91523?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF&labelColor=4a0e16" alt="REQUISITOS"></a>
+<a href="#instalacion"><img src="https://img.shields.io/badge/INSTALACI%C3%93N-C8102E?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgM3YxMk03IDEwbDUgNSA1LTVNNCAyMGgxNiIvPjwvc3ZnPg%3D%3D&labelColor=4a0e16" alt="INSTALACIÓN"></a>
+<a href="#configuracion"><img src="https://img.shields.io/badge/CONFIGURAR-D90429?style=for-the-badge&logo=dotenv&logoColor=FFFFFF&labelColor=4a0e16" alt="CONFIGURAR"></a>
 </p>
 
 <p align="center">
-<a href="#-vincular-whatsapp"><img src="https://img.shields.io/badge/VINCULAR-B91523?style=for-the-badge&logo=whatsapp&logoColor=FFFFFF&labelColor=4a0e16" alt="VINCULAR"></a>
-<a href="#-si-algo-falla"><img src="https://img.shields.io/badge/PROBLEMAS-D90429?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSI4IiB5PSI4IiB3aWR0aD0iOCIgaGVpZ2h0PSIxMiIgcng9IjQiLz48cGF0aCBkPSJNMTIgOHYxMk04IDEzSDRNMTYgMTNoNE04LjUgOS41TDUgNi41TTE1LjUgOS41TDE5IDYuNU04IDE3LjVsLTMuNSAyTTE2IDE3LjVsMy41IDJNOSA2YTMgMyAwIDAxNiAwIi8%2BPC9zdmc%2B&labelColor=4a0e16" alt="PROBLEMAS"></a>
-<a href="#-antes-de-dejarlo-corriendo"><img src="https://img.shields.io/badge/SEGURIDAD-E5173F?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgM2w4IDN2NmMwIDUtMy41IDgtOCA5LTQuNS0xLTgtNC04LTlWNnoiLz48cGF0aCBkPSJNOSAxMmwyIDIgNC00Ii8%2BPC9zdmc%2B&labelColor=4a0e16" alt="SEGURIDAD"></a>
+<a href="#vincular"><img src="https://img.shields.io/badge/VINCULAR-B91523?style=for-the-badge&logo=whatsapp&logoColor=FFFFFF&labelColor=4a0e16" alt="VINCULAR"></a>
+<a href="#problemas"><img src="https://img.shields.io/badge/PROBLEMAS-D90429?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSI4IiB5PSI4IiB3aWR0aD0iOCIgaGVpZ2h0PSIxMiIgcng9IjQiLz48cGF0aCBkPSJNMTIgOHYxMk04IDEzSDRNMTYgMTNoNE04LjUgOS41TDUgNi41TTE1LjUgOS41TDE5IDYuNU04IDE3LjVsLTMuNSAyTTE2IDE3LjVsMy41IDJNOSA2YTMgMyAwIDAxNiAwIi8%2BPC9zdmc%2B&labelColor=4a0e16" alt="PROBLEMAS"></a>
+<a href="#seguridad"><img src="https://img.shields.io/badge/SEGURIDAD-E5173F?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgM2w4IDN2NmMwIDUtMy41IDgtOCA5LTQuNS0xLTgtNC04LTlWNnoiLz48cGF0aCBkPSJNOSAxMmwyIDIgNC00Ii8%2BPC9zdmc%2B&labelColor=4a0e16" alt="SEGURIDAD"></a>
 </p>
 
 <p align="center">
-<a href="#-sub-bots"><img src="https://img.shields.io/badge/SUB%20BOTS-B91523?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSI0IiB5PSI4IiB3aWR0aD0iMTYiIGhlaWdodD0iMTIiIHJ4PSIzIi8%2BPHBhdGggZD0iTTEyIDR2NE05IDEzLjV2MU0xNSAxMy41djFNMiAxM3YzTTIyIDEzdjMiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjMuNSIgcj0iMSIvPjwvc3ZnPg%3D%3D&labelColor=4a0e16" alt="SUB BOTS"></a>
-<a href="#-estructura-del-proyecto"><img src="https://img.shields.io/badge/ESTRUCTURA-D90429?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMyA2YTEgMSAwIDAxMS0xaDVsMiAyaDhhMSAxIDAgMDExIDF2MTBhMSAxIDAgMDEtMSAxSDRhMSAxIDAgMDEtMS0xeiIvPjwvc3ZnPg%3D%3D&labelColor=4a0e16" alt="ESTRUCTURA"></a>
-<a href="#-licencia"><img src="https://img.shields.io/badge/LICENCIA-E5173F?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNyAzaDhsNCA0djE0SDd6Ii8%2BPHBhdGggZD0iTTE1IDN2NGg0TTEwIDEyaDZNMTAgMTZoNiIvPjwvc3ZnPg%3D%3D&labelColor=4a0e16" alt="LICENCIA"></a>
+<a href="#sub-bots"><img src="https://img.shields.io/badge/SUB%20BOTS-B91523?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSI0IiB5PSI4IiB3aWR0aD0iMTYiIGhlaWdodD0iMTIiIHJ4PSIzIi8%2BPHBhdGggZD0iTTEyIDR2NE05IDEzLjV2MU0xNSAxMy41djFNMiAxM3YzTTIyIDEzdjMiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjMuNSIgcj0iMSIvPjwvc3ZnPg%3D%3D&labelColor=4a0e16" alt="SUB BOTS"></a>
+<a href="#estructura"><img src="https://img.shields.io/badge/ESTRUCTURA-D90429?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMyA2YTEgMSAwIDAxMS0xaDVsMiAyaDhhMSAxIDAgMDExIDF2MTBhMSAxIDAgMDEtMSAxSDRhMSAxIDAgMDEtMS0xeiIvPjwvc3ZnPg%3D%3D&labelColor=4a0e16" alt="ESTRUCTURA"></a>
+<a href="#licencia"><img src="https://img.shields.io/badge/LICENCIA-E5173F?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNyAzaDhsNCA0djE0SDd6Ii8%2BPHBhdGggZD0iTTE1IDN2NGg0TTEwIDEyaDZNMTAgMTZoNiIvPjwvc3ZnPg%3D%3D&labelColor=4a0e16" alt="LICENCIA"></a>
 <a href="https://github.com/Dixguitop/NyxBot/fork"><img src="https://img.shields.io/badge/FORK-F23A4F?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSI2IiBjeT0iNSIgcj0iMiIvPjxjaXJjbGUgY3g9IjE4IiBjeT0iNSIgcj0iMiIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTkiIHI9IjIiLz48cGF0aCBkPSJNNiA3djJhMyAzIDAgMDAzIDNoNmEzIDMgMCAwMDMtM1Y3TTEyIDEydjUiLz48L3N2Zz4%3D&labelColor=4a0e16" alt="FORK"></a>
 </p>
 
@@ -45,6 +45,8 @@
 
 <p align="center"><img src="assets/readme/divisor.svg" width="100%" alt=""></p>
 
+<a id="que-trae"></a>
+
 ## ✨ Qué trae
 
 | | | |
@@ -54,7 +56,7 @@
 | 🖌️ **Edición**<br>Quitar fondo, mejorar, pixelar, blur y más | 🧰 **Utilidades e IA**<br>Chat con IA, imágenes, traductor, QR, clima y más | 🛡️ **Moderación**<br>Antilink, warns, bienvenida, kick y control del grupo |
 | 👑 **Dueño**<br>Apagar comandos, ban, broadcast y sub bots | 🌐 **General**<br>Menú y ping | 🔞 **NSFW**<br>Contenido +18, se apaga con `.cmd off nsfw` |
 
-<p align="center"><img src="assets/readme/divisor.svg" width="100%" alt=""></p>
+<a id="instalacion"></a>
 
 ## 🚀 Instalación
 
@@ -79,7 +81,7 @@ bash iniciar.sh
 o npm start (funciona igual)
 ```
 
-La primera vez te pide vincular WhatsApp, mira [Vincular WhatsApp](#-vincular-whatsapp). Cuando conecte escribe `.ping` y `.menu`.
+La primera vez te pide vincular WhatsApp, mira [Vincular WhatsApp](#vincular). Cuando conecte escribe `.ping` y `.menu`.
 
 Para que siga prendido al cerrar Termux: `tmux new -s nyx`, luego `bash iniciar.sh`, y sales con `Ctrl + B` y `D`. Desactiva también la optimización de batería de Termux.
 
@@ -106,7 +108,7 @@ Si no existe `~/storage`, corre antes `termux-setup-storage`. No lo ejecutes des
 
 </details>
 
-<p align="center"><img src="assets/readme/divisor.svg" width="100%" alt=""></p>
+<a id="requisitos"></a>
 
 ## 📋 Requisitos
 
@@ -125,7 +127,7 @@ Si no existe `~/storage`, corre antes `termux-setup-storage`. No lo ejecutes des
 - En celular te va bien con Android de 3 GB de RAM o más.
 - En un host necesitas Node 22, ffmpeg y yt-dlp, y que no borre `auth/`, `data/` ni `database/` al reiniciar. Muchos hosts gratis no dejan instalarlos.
 
-<p align="center"><img src="assets/readme/divisor.svg" width="100%" alt=""></p>
+<a id="configuracion"></a>
 
 ## 🔑 Configuración
 
@@ -182,7 +184,7 @@ Usa una cuenta secundaria: las cookies son tu sesión. El `.gitignore` ya lo exc
 
 </details>
 
-<p align="center"><img src="assets/readme/divisor.svg" width="100%" alt=""></p>
+<a id="vincular"></a>
 
 ## 🔗 Vincular WhatsApp
 
@@ -208,19 +210,19 @@ La primera vez que prendes el bot te pregunta cómo conectarlo:
 - Sin consola interactiva (hosts), usa el QR automáticamente.
 - No lo tengas prendido dos veces con la misma sesión.
 
-<p align="center"><img src="assets/readme/divisor.svg" width="100%" alt=""></p>
+<a id="menu-imagenes"></a>
 
 ## 🖼️ Menú con imágenes
 
 Pon imágenes `.jpg` en `assets/menu/`. Cada `.menu` manda una al azar. Si la carpeta está vacía, manda el menú en texto.
 
-<p align="center"><img src="assets/readme/divisor.svg" width="100%" alt=""></p>
+<a id="sub-bots"></a>
 
 ## 🤖 Sub bots
 
 `.serbot` (también `.subbot` y `.jadibot`) conecta otro número como sub bot, por QR o código. Cada uno guarda su sesión en `subbots/` y gasta RAM extra: si tu celular va justo, usa pocos o ninguno.
 
-<p align="center"><img src="assets/readme/divisor.svg" width="100%" alt=""></p>
+<a id="estructura"></a>
 
 ## 🧩 Estructura del proyecto
 
@@ -241,7 +243,7 @@ subbots/            sesiones de sub bots (se crea con .serbot)
 
 Para respaldo guarda `database/`, `data/`, `.env` y `auth/`.
 
-<p align="center"><img src="assets/readme/divisor.svg" width="100%" alt=""></p>
+<a id="problemas"></a>
 
 ## 🔧 Si algo falla
 
@@ -256,7 +258,7 @@ Para respaldo guarda `database/`, `data/`, `.env` y `auth/`.
 - **`node` con versión vieja:** `pkg upgrade` y revisa con `node -v` (necesitas 22+).
 - **Error de límite en una descarga o búsqueda:** espera unos segundos y reintenta.
 
-<p align="center"><img src="assets/readme/divisor.svg" width="100%" alt=""></p>
+<a id="seguridad"></a>
 
 ## 🔒 Antes de dejarlo corriendo
 
@@ -265,13 +267,13 @@ Para respaldo guarda `database/`, `data/`, `.env` y `auth/`.
 - `OWNER_NUMBER` es quien controla el bot: pon solo tu número.
 - Si no quieres contenido +18: `.cmd off nsfw`.
 
-<p align="center"><img src="assets/readme/divisor.svg" width="100%" alt=""></p>
+<a id="licencia"></a>
 
 ## 📄 Licencia
 
 NyxBot va con licencia **GPL-3.0**. Puedes usarlo, modificarlo y compartirlo, pero si publicas tu versión tiene que seguir siendo código abierto con la misma licencia y conservando los créditos. Está en [`LICENSE`](LICENSE).
 
-<p align="center"><img src="assets/readme/divisor.svg" width="100%" alt=""></p>
+<a id="contacto"></a>
 
 ## 📞 ¿Tienes algún problema?
 
