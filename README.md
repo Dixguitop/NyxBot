@@ -68,7 +68,6 @@ Ahora configura el bot (siguiente sección) y préndelo:
 
 ```bash
 bash iniciar.sh
-o npm start (funciona igual)
 ```
 
 La primera vez te pide vincular WhatsApp, mira [Vincular WhatsApp](#-vincular-whatsapp). Cuando conecte escribe `.ping` y `.menu`.
@@ -280,10 +279,12 @@ Escríbeme a mi WhatsApp con lo que intentabas hacer y el error que sale en la c
 
 <br>
 
-<a href="https://github.com/Dixguitop/NyxBot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Dixguitop&repo=NyxBot&theme=tokyonight&show_owner=true" alt="NyxBot en GitHub"></a>
+<a href="https://github.com/Dixguitop/NyxBot/stargazers"><img src="https://img.shields.io/github/stars/Dixguitop/NyxBot?style=for-the-badge&logo=github&logoColor=white&color=8A2BE2&labelColor=2b1d4f" alt="Estrellas"></a>
+<a href="https://github.com/Dixguitop/NyxBot/forks"><img src="https://img.shields.io/github/forks/Dixguitop/NyxBot?style=for-the-badge&logo=github&logoColor=white&color=F107A3&labelColor=2b1d4f" alt="Forks"></a>
 
 <br>
 
 Hecho por **Dixguitoop** 🌙
 
 </div>
+
