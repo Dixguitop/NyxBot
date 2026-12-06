@@ -14,7 +14,22 @@ const MAX_MIN = Number(process.env.PLAY_MAX_MIN || 12);
 const MAX_MB = Number(process.env.PLAY_MAX_MB || 60);
 const MAX_SIMULTANEOS = Number(process.env.PLAY_SIMULTANEOS || 2);
 
-const LIMITE_TOTAL_MS = Number(process.env.PLAY_LIMITE_SEG || 240) * 1000;
+const LIMITE_TOTAL_MS = Number(process.env.PLAY_LIMITE_SEG || 180) * 1000;
+// Si la API no entrega el audio en estos segundos, yt-dlp arranca EN PARALELO (gana el primero que termine)
+const RELEVO_YTDLP_MS = Number(process.env.PLAY_RELEVO_SEG || 8) * 1000;
+
+const YTDLP_PROXY = process.env.YTDLP_PROXY || '';
+const API_BUSQUEDA_MS = Number(process.env.PLAY_API_MS || 25) * 1000;
+const API_DESCARGA_MS = Number(process.env.PLAY_API_DESCARGA_MS || 45) * 1000;
+
+const conTope = (promesa, ms, mensaje) => {
+  let t;
+  const tope = new Promise((_, rej) => { t = setTimeout(() => rej(new Error(mensaje)), ms); });
+  return Promise.race([promesa, tope]).finally(() => clearTimeout(t));
+};
+
+const esFalloDeRed = (m) =>
+  /timed out|timeout|tiempo|Unable to download|Temporary failure|unreachable|ECONN|ETIMEDOUT|ENOTFOUND|cabeceras|detenida|vac[ií]o/i.test(String(m));
 
 let activos = 0;
 let apiCaidaHasta = 0;
@@ -65,8 +80,9 @@ try {
   }
 } catch {  }
 
-function correrYtDlp(args, { inactividadMs = 30_000, totalMs = 240_000 } = {}) {
+function correrYtDlp(args, { inactividadMs = 30_000, totalMs = 240_000, signal } = {}) {
   return new Promise((resolve, reject) => {
+    if (signal?.aborted) return reject(new Error('cancelado'));
     const p = spawn('yt-dlp', args, { detached: true, stdio: ['ignore', 'pipe', 'pipe'] });
     let fin = false;
     let stderr = '';
@@ -78,11 +94,14 @@ function correrYtDlp(args, { inactividadMs = 30_000, totalMs = 240_000 } = {}) {
       fin = true;
       clearTimeout(timerInactividad);
       clearTimeout(timerTotal);
+      signal?.removeEventListener('abort', alCancelar);
       fn(valor);
     };
     const matar = () => {
       try { process.kill(-p.pid, 'SIGKILL'); } catch { try { p.kill('SIGKILL'); } catch {  } }
     };
+    const alCancelar = () => { matar(); terminar(reject, new Error('cancelado')); };
+    signal?.addEventListener('abort', alCancelar, { once: true });
     const armarInactividad = () => {
       clearTimeout(timerInactividad);
       timerInactividad = setTimeout(() => {
@@ -121,8 +140,10 @@ function intentosYtDlp(url, plantilla) {
     '-x', '--audio-format', 'mp3', '--audio-quality', '4',
     '--no-playlist', '--no-warnings', '--newline', '--no-mtime',
     '--force-ipv4',
-    '--socket-timeout', '15',
-    '--retries', '1', '--fragment-retries', '1', '--extractor-retries', '1',
+    '--socket-timeout', '30',
+    '--retries', '2', '--fragment-retries', '2', '--extractor-retries', '2',
+    '-N', '4',
+    ...(YTDLP_PROXY ? ['--proxy', YTDLP_PROXY] : []),
     '--max-filesize', `${MAX_MB}M`,
     '-o', plantilla,
   ];
@@ -130,24 +151,28 @@ function intentosYtDlp(url, plantilla) {
   const js = ['--js-runtimes', `node:${process.execPath}`];
 
   return [
-    { nombre: 'auto', args: [...base, ...js, '--remote-components', 'ejs:github', ...cookies, url], opciones: { inactividadMs: 90_000 } },
-    { nombre: 'web_safari', args: [...base, ...js, ...cookies, '--extractor-args', 'youtube:player_client=web_safari', url], opciones: { inactividadMs: 60_000 } },
-    { nombre: 'android', args: [...base, '--extractor-args', 'youtube:player_client=android', url] },
-    { nombre: 'tv', args: [...base, ...js, ...cookies, '--extractor-args', 'youtube:player_client=tv', url] },
+    { nombre: 'auto', args: [...base, ...js, ...cookies, url], opciones: { inactividadMs: 30_000, totalMs: 60_000 } },
+    { nombre: 'tv', args: [...base, ...js, ...cookies, '--extractor-args', 'youtube:player_client=tv', url], opciones: { inactividadMs: 30_000, totalMs: 60_000 } },
+    { nombre: 'web_safari', args: [...base, ...js, ...cookies, '--extractor-args', 'youtube:player_client=web_safari', url], opciones: { inactividadMs: 30_000, totalMs: 60_000 } },
+    { nombre: 'android', args: [...base, ...cookies, '--extractor-args', 'youtube:player_client=android', url], opciones: { inactividadMs: 30_000, totalMs: 60_000 } },
+    // Último recurso: descarga el solver JS desde GitHub (lento si la red es mala)
+    { nombre: 'auto-github', args: [...base, ...js, '--remote-components', 'ejs:github', ...cookies, url], opciones: { inactividadMs: 30_000, totalMs: 60_000 } },
   ];
 }
 
-async function conYtDlp(url, plantilla, rutaMp3) {
+async function conYtDlp(url, plantilla, rutaMp3, signal) {
   const inicio = Date.now();
   let intentos = intentosYtDlp(url, plantilla);
   if (clienteBueno) intentos = [...intentos.filter((i) => i.nombre === clienteBueno), ...intentos.filter((i) => i.nombre !== clienteBueno)];
   let ultimo;
+  let fallosRed = 0;
   for (const intento of intentos) {
+    if (signal?.aborted) throw new Error('cancelado');
     const restante = LIMITE_TOTAL_MS - (Date.now() - inicio);
     if (restante < 10_000) { ultimo = ultimo || new Error('Se agotó el tiempo límite'); break; }
     const t0 = Date.now();
     try {
-      await correrYtDlp(intento.args, { ...intento.opciones, totalMs: Math.min(240_000, restante) });
+      await correrYtDlp(intento.args, { ...intento.opciones, totalMs: Math.min(intento.opciones?.totalMs || 240_000, restante), signal });
       if (fs.existsSync(rutaMp3) && fs.statSync(rutaMp3).size > 20 * 1024) {
         clienteBueno = intento.nombre;
         console.log(`[.play] yt-dlp (${intento.nombre}) OK en ${seg(t0)}`);
@@ -155,10 +180,16 @@ async function conYtDlp(url, plantilla, rutaMp3) {
       }
       ultimo = new Error('yt-dlp terminó pero no dejó el mp3');
     } catch (e) {
+      if (signal?.aborted || e.message === 'cancelado') throw new Error('cancelado');
       ultimo = e;
       if (clienteBueno === intento.nombre) clienteBueno = null;
       console.warn(`[.play] yt-dlp (${intento.nombre}) falló en ${seg(t0)}: ${e.message}`);
       if (/no está instalado|Video unavailable|Private video|removed|This video is not available/i.test(e.message)) break;
+      fallosRed = esFalloDeRed(e.message) ? fallosRed + 1 : 0;
+      if (fallosRed >= 3) {
+        ultimo = new Error('Este equipo no logra conectar con YouTube (timeouts seguidos). Revisa tu conexión/DNS, usa YTDLP_PROXY o un VPN.');
+        break;
+      }
     }
   }
   if (ultimo && /Requested format is not available|HTTP Error 403|needs to be reloaded|sin respuesta|tiempo máximo/i.test(ultimo.message)) {
@@ -167,8 +198,68 @@ async function conYtDlp(url, plantilla, rutaMp3) {
   throw ultimo;
 }
 
-async function conApi(url) {
-  const r = await luxSimple('/api/youtube', { query: url, type: 'audio' }, 40_000, 0);
+// El enlace de la API a veces tarda en dar cabeceras (~20 s), llega vacío o se queda colgado a mitad.
+// Se mide por inactividad (no por tiempo fijo) y se reintenta el mismo enlace.
+async function bajarStream(enlace, { cabecerasMs = 20_000, inactividadMs = 12_000, totalMs = 60_000, signal } = {}) {
+  if (signal?.aborted) throw new Error('cancelado');
+  const ctl = new AbortController();
+  const alCancelar = () => ctl.abort(new Error('cancelado'));
+  signal?.addEventListener('abort', alCancelar, { once: true });
+  const tTotal = setTimeout(() => ctl.abort(new Error(`descarga superó ${Math.round(totalMs / 1000)}s`)), totalMs);
+  let t = setTimeout(() => ctl.abort(new Error(`sin cabeceras en ${Math.round(cabecerasMs / 1000)}s`)), cabecerasMs);
+  try {
+    const res = await fetch(enlace, {
+      signal: ctl.signal,
+      headers: { 'User-Agent': 'NyxBot/2.0 (WhatsApp Bot; LuxInfinity)' },
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const reader = res.body.getReader();
+    const trozos = [];
+    let bytes = 0;
+    for (;;) {
+      clearTimeout(t);
+      t = setTimeout(() => ctl.abort(new Error(`descarga detenida (${Math.round(inactividadMs / 1000)}s sin datos)`)), inactividadMs);
+      const { done, value } = await reader.read();
+      if (done) break;
+      trozos.push(value);
+      bytes += value.length;
+      if (bytes > MAX_MB * 1024 * 1024) throw new Error(`El audio pesa más de ${MAX_MB} MB`);
+    }
+    return Buffer.concat(trozos);
+  } finally {
+    clearTimeout(t);
+    clearTimeout(tTotal);
+    signal?.removeEventListener('abort', alCancelar);
+  }
+}
+
+async function descargarDeApi(enlace, signal, intentos = 2) {
+  const limite = Date.now() + API_DESCARGA_MS;
+  let ultimo = new Error('La descarga de la API no se pudo iniciar');
+  for (let i = 1; i <= intentos; i++) {
+    const restante = limite - Date.now();
+    if (restante < 10_000 || signal?.aborted) break;
+    try {
+      const buffer = await bajarStream(enlace, { totalMs: Math.min(60_000, restante), signal });
+      if (pareceAudio(buffer)) return buffer;
+      ultimo = new Error(`La API devolvió un archivo vacío (${buffer.length} bytes)`);
+    } catch (e) {
+      if (/pesa más de|cancelado/.test(e.message)) throw e;
+      ultimo = e;
+    }
+    console.warn(`[.play] descarga de la API, intento ${i}/${intentos}: ${ultimo.message}`);
+    await new Promise((r) => setTimeout(r, 800));
+  }
+  throw ultimo;
+}
+
+async function conApi(url, signal) {
+  const r = await conTope(
+    luxSimple('/api/youtube', { query: url, type: 'audio' }, API_BUSQUEDA_MS, 0),
+    API_BUSQUEDA_MS + 2_000,
+    `La API no respondió en ${API_BUSQUEDA_MS / 1000}s`
+  );
+  if (signal?.aborted) throw new Error('cancelado');
   if (!r.ok) throw new Error(r.message || 'La API no respondió');
   const d = r.data || {};
   const enlace = d.selected?.url || urlDeMedia(d, 'audio');
@@ -176,12 +267,58 @@ async function conApi(url) {
     console.warn('[.play] respuesta de la API (para depurar):', JSON.stringify(d).slice(0, 400));
     throw new Error('La API no devolvió enlace de audio');
   }
-  const buffer = await luxDownloadBuffer(enlace, 90_000);
-  if (!pareceAudio(buffer)) throw new Error('La API devolvió un archivo inválido');
+  const buffer = await descargarDeApi(enlace, signal);
   if (buffer.length > MAX_MB * 1024 * 1024) throw new Error(`El audio pesa más de ${MAX_MB} MB`);
   const ext = String(d.media?.extension || 'm4a').replace(/[^a-z0-9]/gi, '').toLowerCase() || 'm4a';
   const mime = d.media?.mime || (ext === 'mp3' ? 'audio/mpeg' : 'audio/mp4');
   return { audio: buffer, mime, ext };
+}
+
+// API y yt-dlp compiten: la API arranca primero y, si no entrega en RELEVO_YTDLP_MS (o falla antes),
+// yt-dlp arranca en paralelo. Gana el primero que termine y el otro se cancela.
+async function obtenerAudio(url, id, rutaMp3) {
+  const ctl = new AbortController();
+  const { signal } = ctl;
+  let abrirYtDlp;
+  const puerta = new Promise((r) => { abrirYtDlp = r; });
+  const timerRelevo = setTimeout(abrirYtDlp, RELEVO_YTDLP_MS);
+
+  const pApi = (async () => {
+    if (Date.now() < apiCaidaHasta) { abrirYtDlp(); throw new Error('API omitida (falló hace poco)'); }
+    const tApi = Date.now();
+    try {
+      const r = await conApi(url, signal);
+      console.log(`[.play] API OK en ${seg(tApi)}`);
+      return { ...r, origen: 'api' };
+    } catch (e) {
+      if (!signal.aborted) {
+        const minutos = esFalloDeRed(e.message) ? 2 : 10;
+        apiCaidaHasta = Date.now() + minutos * 60_000;
+        console.warn(`[.play] API falló en ${seg(tApi)} (${e.message}); se salta ${minutos} min`);
+      }
+      abrirYtDlp();
+      throw e;
+    }
+  })();
+
+  const pYt = (async () => {
+    await puerta;
+    if (signal.aborted) throw new Error('cancelado');
+    console.log('[.play] yt-dlp en marcha (en paralelo con la API)');
+    await conYtDlp(url, path.join(TEMP_DIR, `${id}.%(ext)s`), rutaMp3, signal);
+    if (fs.statSync(rutaMp3).size > MAX_MB * 1024 * 1024) throw new Error(`El audio pesa más de ${MAX_MB} MB`);
+    return { audio: { url: rutaMp3 }, mime: 'audio/mpeg', ext: 'mp3', origen: 'ytdlp' };
+  })();
+
+  try {
+    return await Promise.any([pApi, pYt]);
+  } catch (e) {
+    // Si fallaron las dos, el error de yt-dlp es el más informativo
+    throw e.errors?.[1] || e;
+  } finally {
+    clearTimeout(timerRelevo);
+    ctl.abort();
+  }
 }
 
 export default {
@@ -265,29 +402,7 @@ export default {
       if (!fs.existsSync(TEMP_DIR)) fs.mkdirSync(TEMP_DIR, { recursive: true });
 
       const tTotal = Date.now();
-      let origen = 'api';
-      let audio;
-      let mime = 'audio/mpeg';
-      let ext = 'mp3';
-      let usarYtDlp = Date.now() < apiCaidaHasta;
-      if (!usarYtDlp) {
-        const tApi = Date.now();
-        try {
-          ({ audio, mime, ext } = await conApi(url));
-          console.log(`[.play] API OK en ${seg(tApi)}`);
-        } catch (eApi) {
-          apiCaidaHasta = Date.now() + 10 * 60_000;
-          console.warn(`[.play] API falló en ${seg(tApi)} (${eApi.message}); se salta 10 min`);
-          usarYtDlp = true;
-        }
-      }
-      if (usarYtDlp) {
-        origen = 'ytdlp';
-        await conYtDlp(url, path.join(TEMP_DIR, `${id}.%(ext)s`), rutaMp3);
-        const peso = fs.statSync(rutaMp3).size;
-        if (peso > MAX_MB * 1024 * 1024) throw new Error(`El audio pesa más de ${MAX_MB} MB`);
-        audio = { url: rutaMp3 };
-      }
+      const { audio, mime, ext, origen } = await obtenerAudio(url, id, rutaMp3);
 
       await sock.sendMessage(from, {
         audio,
